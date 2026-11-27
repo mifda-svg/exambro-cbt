@@ -19,8 +19,9 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Generate Gradle Wrapper & Build APK
+      - name: Hapus UTF-8 BOM & Build APK
         run: |
+          find . -type f \( -name "*.gradle" -o -name "*.properties" -o -name "*.xml" -o -name "*.kt" \) -exec sed -i '1s/^\xEF\xBB\xBF//' {} +
           gradle wrapper --gradle-version 8.5
           chmod +x gradlew
           ./gradlew assembleDebug
