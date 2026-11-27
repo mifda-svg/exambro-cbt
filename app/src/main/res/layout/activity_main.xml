@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A">
+    <WebView
+        android:id="@+id/webViewExam"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <LinearLayout
+        android:id="@+id/layoutError"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0F172A"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Koneksi Server Terputus"
+            android:textColor="#F87171"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="24dp"
+            android:text="Tidak dapat menjangkau server ujian lokal. Pastikan perangkat terhubung ke jaringan Wi-Fi ujian lalu tekan tombol di bawah."
+            android:textAlignment="center"
+            android:textColor="#94A3B8"
+            android:textSize="14sp" />
+        <Button
+            android:id="@+id/btnRetry"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#0284C7"
+            android:text="HUBUNGKAN ULANG"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnExitPengawas"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="8dp"
+        android:alpha="0.75"
+        android:backgroundTint="#DC2626"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:text="Keluar"
+        android:textColor="#FFFFFF"
+        android:textSize="11sp" />
+</RelativeLayout>
